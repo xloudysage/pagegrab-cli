@@ -1,0 +1,6 @@
+﻿.venv/
+.page-venv/
+Results/
+__pycache__/
+*.pyc
+.env
